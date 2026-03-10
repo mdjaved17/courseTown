@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+
+<img class="logo" src="/images/logo.png" alt="logo">
+<p>Course Town</p>
+<div class="links">
+
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+<a href="/privacy">Privacy Policy</a>
+
+<% if(currentUser){ %>
+
+<a href="/admin">
+<button class="login">Add Listing</button>
+</a>
+
+<% } %>
+
+</div>
+
+</nav>
+</body>
+</html>

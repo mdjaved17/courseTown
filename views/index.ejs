@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="description" content="Discover useful tools, websites and resources in one place.">
+<meta name="keywords" content="tools, resources, websites, directory">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/style.css">
+<title>Home</title>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="brand">
+<img class="logo" src="/images/logo.png" alt="logo">
+<p class="brand-name">Course Town</p>
+</div>
+
+<!-- MOBILE TOGGLE -->
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<div class="links" id="navLinks">
+
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+<a href="/privacy">Privacy Policy</a>
+
+<% if(currentUser){ %>
+<a href="/admin">
+<button class="login">Add Listing</button>
+</a>
+<% } %>
+
+</div>
+
+</nav>
+
+
+<!-- AD SPACE -->
+
+<div style="height:90px;width:100%;background:#f1f1f1;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+Advertisement Space
+</div>
+
+
+<!-- HERO SECTION -->
+
+<section class="modern-hero">
+
+<div class="hero-left">
+
+<img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=1074&auto=format&fit=crop" alt="hero">
+
+</div>
+
+<div class="hero-right">
+
+<h1>Learn Your Favorite Course From Online</h1>
+
+<div class="hero-buttons">
+
+<a href="#courses">
+<button class="browse-btn">Browse Our Courses</button>
+</a>
+
+<a href="#">
+<button class="telegram-btn">Join us on Telegram</button>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- POPULAR COURSES -->
+
+<section class="popular-section">
+
+<h2 class="popular-title">Popular Courses</h2>
+
+<div class="course-tabs">
+
+<button class="tab active" onclick="showTab('eduonix')">Eduonix</button>
+<button class="tab" onclick="showTab('udemy')">Udemy</button>
+<button class="tab" onclick="showTab('udacity')">Udacity</button>
+<button class="tab" onclick="showTab('coursera')">Coursera</button>
+
+</div>
+
+
+<div class="tab-content active" id="eduonix">
+
+<div class="course-grid">
+
+<div class="course-card">Ads</div>
+<div class="course-card">Ads</div>
+<div class="course-card">Ads</div>
+
+</div>
+
+</div>
+
+
+<div class="tab-content" id="udemy">
+
+<div class="course-grid">
+
+<div class="course-card">Udemy ads</div>
+<div class="course-card">Udemy Course 2</div>
+<div class="course-card">Udemy ads</div>
+
+</div>
+
+</div>
+
+
+<div class="tab-content" id="udacity">
+
+<div class="course-grid">
+
+<div class="course-card">Ads</div>
+<div class="course-card">Ads</div>
+
+</div>
+
+</div>
+
+
+<div class="tab-content" id="coursera">
+
+<div class="course-grid">
+
+<div class="course-card">Coursera ads</div>
+<div class="course-card">Coursera Course 2</div>
+<div class="course-card">Coursera ads</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FEATURED COURSES -->
+
+<section class="courses-section" id="courses">
+
+<!-- <h2 class="section-title">Featured Courses</h2> -->
+
+<div class="listing-container">
+
+<% listings.forEach(function(listing){ %>
+
+<a style="text-decoration: none; color: inherit;" class="card-link" href="/listing/<%= listing._id %>">
+
+<div class="card">
+
+<img src="<%= listing.image %>" alt="listing">
+
+<h3><%= listing.title %></h3>
+
+<p><%= listing.description %></p>
+
+</div>
+
+</a>
+
+<% }) %>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2026 Course Town</p>
+<a href="/privacy">Privacy Policy</a>
+
+</footer>
+
+
+<!-- SCRIPTS -->
+
+<script>
+
+function toggleMenu(){
+let nav = document.getElementById("navLinks");
+nav.classList.toggle("active");
+}
+
+function showTab(tabId){
+
+document.querySelectorAll(".tab").forEach(btn=>{
+btn.classList.remove("active")
+})
+
+document.querySelectorAll(".tab-content").forEach(tab=>{
+tab.classList.remove("active")
+})
+
+document.getElementById(tabId).classList.add("active")
+
+event.target.classList.add("active")
+
+}
+
+</script>
+
+</body>
+</html>

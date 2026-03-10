@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/style.css">
+
+<title>About - Course Town</title>
+
+<style>
+
+.about-container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+line-height:1.7;
+}
+
+.about-container h1{
+margin-bottom:20px;
+}
+
+.about-section{
+margin-top:30px;
+}
+
+.about-section h2{
+margin-bottom:10px;
+}
+
+.about-box{
+background:#f8f8f8;
+padding:20px;
+border-radius:10px;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<img class="logo" src="/images/logo.png" alt="logo">
+
+<div class="links">
+
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+<a href="/privacy">Privacy Policy</a>
+
+<% if(currentUser){ %>
+<a href="/admin">
+<button class="login">Add Listing</button>
+</a>
+<% } %>
+
+</div>
+
+</nav>
+
+
+<div class="about-container">
+
+<h1>About Course Town</h1>
+
+<p>
+Course Town is a free educational resource platform created to help learners 
+discover useful online courses, tools, and learning resources in one place.
+Our goal is simple — make high-quality learning resources easily accessible 
+to everyone.
+</p>
+
+<div class="about-section">
+
+<h2>Our Mission</h2>
+
+<p>
+The internet has thousands of amazing learning platforms, but it can be 
+difficult to find the right courses and resources. Course Town helps solve 
+this problem by collecting and sharing valuable learning opportunities 
+from trusted platforms across the web.
+</p>
+
+</div>
+
+
+<div class="about-section">
+
+<h2>What You Can Find Here</h2>
+
+<div class="about-box">
+
+<ul>
+
+<li>Free programming courses</li>
+
+<li>Web development learning resources</li>
+
+<li>Educational tools and platforms</li>
+
+<li>Technology and coding tutorials</li>
+
+<li>Other valuable online learning websites</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<div class="about-section">
+
+<h2>Educational Purpose</h2>
+
+<p>
+All the listings shared on this website are intended for educational and 
+informational purposes. We only share links to publicly available and legal 
+resources to help students and learners improve their knowledge and skills.
+</p>
+
+</div>
+
+
+<div class="about-section">
+
+<h2>Our Vision</h2>
+
+<p>
+Our vision is to build a platform where students, developers, and curious 
+learners can easily discover useful learning opportunities without spending 
+hours searching across the internet.
+</p>
+
+<p>
+We believe that education should be accessible to everyone, and we hope that 
+Course Town helps people find the right resources to learn something new 
+every day.
+</p>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<p>© 2026 Course Town</p>
+
+<a href="/">Home</a> |
+<a href="/about">About</a> |
+<a href="/contact">Contact</a> |
+<a href="/privacy">Privacy Policy</a>
+
+</footer>
+
+</body>
+
+</html>

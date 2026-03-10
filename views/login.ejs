@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* Login Card */
+
+      .login-container {
+        background: white;
+        padding: 40px;
+        width: 350px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .login-container h2 {
+        text-align: center;
+        margin-bottom: 25px;
+      }
+
+      /* Input fields */
+
+      .input-group {
+        margin-bottom: 20px;
+      }
+
+      .input-group label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+      }
+
+      .input-group input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        outline: none;
+      }
+
+      .input-group input:focus {
+        border-color: #667eea;
+      }
+
+      /* Button */
+
+      .login-btn {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        background: #667eea;
+        color: white;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .login-btn:hover {
+        background: #5a67d8;
+      }
+
+      /* Bottom text */
+
+      .bottom-text {
+        text-align: center;
+        margin-top: 15px;
+      }
+
+      .bottom-text a {
+        color: #667eea;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="login-container">
+      <h2>Login</h2>
+
+      <form action="/login" method="POST">
+        <div class="input-group">
+          <label>Email</label>
+          <input
+            type="text"
+            name="username"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input
+            type="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+
+        <button class="login-btn">Login</button>
+      </form>
+
+      <div class="bottom-text">
+        <p>Don't have an account? <a href="/signup">Register</a></p>
+      </div>
+    </div>
+  </body>
+</html>

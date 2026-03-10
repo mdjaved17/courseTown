@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/style.css">
+<title><%= listing.title %></title>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<img class="logo" src="/images/logo.png" alt="logo">
+
+<div class="links">
+
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+<a href="/privacy">Privacy Policy</a>
+<% if(currentUser){ %>
+
+<a href="/admin">
+<button class="login">Add Listing</button>
+</a>
+
+<% } %>
+
+</div>
+
+</nav>
+
+
+<!-- TOP AD -->
+<div class="top-ad">
+AdSense Top Banner
+</div>
+
+
+<div class="main-layout">
+
+<!-- LEFT AD -->
+<div class="side-ad">
+AdSense Left
+</div>
+
+
+<!-- MAIN CONTENT -->
+
+<div class="listing-detail">
+
+<h1><%= listing.title %></h1>
+
+<img src="<%= listing.image %>" width="350">
+
+<p><%= listing.description %></p>
+
+<h3 id="timer">Please wait 10 seconds...</h3>
+
+<button id="visitBtn" disabled>Click to get link</button>
+
+</div>
+
+
+<!-- RIGHT AD -->
+
+<div class="side-ad">
+AdSense Right
+</div>
+
+
+</div>
+
+
+
+<script>
+
+let time = 10;
+
+const timer = document.getElementById("timer");
+const btn = document.getElementById("visitBtn");
+
+const countdown = setInterval(()=>{
+
+time--;
+
+timer.innerText = "Please wait " + time + " seconds...";
+
+if(time <= 0){
+
+clearInterval(countdown);
+
+timer.innerText = "Link ready!";
+
+btn.disabled = false;
+
+}
+
+},1000);
+
+
+btn.addEventListener("click",()=>{
+
+window.location.href = "<%= listing.websiteLink %>";
+
+});
+
+</script>
+
+</body>
+</html>
