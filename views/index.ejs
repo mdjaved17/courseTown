@@ -162,11 +162,9 @@ Advertisement Space
 
 <div class="card">
 
-<img src="<%= listing.image %>" alt="listing">
+<img src="<%= listing.image ? listing.image : '/images/default-course.jpg' %>" alt="listing">
 
 <h3><%= listing.title %></h3>
-
-<p><%= listing.description %></p>
 
 </div>
 

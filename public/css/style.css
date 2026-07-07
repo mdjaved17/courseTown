@@ -105,15 +105,9 @@ position:relative;
     transform: translateY(-1px);
 }
 
-.listing-container{
-display:flex;
-gap:20px;
-flex-wrap:wrap;
-margin-top:30px;
-}
 
 .card{
-width:250px;
+width:300px;
 border-radius:10px;
 overflow:hidden;
 box-shadow:0 4px 10px rgba(0,0,0,0.2);
@@ -242,6 +236,7 @@ gap:20px;
 flex-wrap:wrap;
 margin-top:20px;
 margin-bottom:60px;
+justify-content:center;
 }
 
 /* MODERN HERO */
@@ -393,4 +388,18 @@ transition:0.3s;
 
 .course-card:hover{
 transform:translateY(-5px);
+}
+
+.card{
+width:280px;
+height:220px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+background:white;
+transition:0.3s;
+display:flex;
+flex-direction:column;
+justify-content:center;
+text-align:center;
 }
